@@ -5,7 +5,7 @@ import papermill as pm
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module="papermill")
 
-list_i = [1.75]
+list_i = [2.25, 2.5, 2.75, 3.0]
 list_pressure = [1]
 list_water = [0.15]
 
