@@ -1,0 +1,15 @@
+
+
+------ SIMULAZIONE DEL 03/12/2026 ALLE ORE 15:19 ------
+=== PARAMETRI CONVERGENTI / MIGLIORI ===
+Pres [Atm]   moltiplicatore  PERC_water   Arricch. INT Arricch. EXTT_WATER [K]  T_FUEL [K]   K_max        std_k_max    K_auto       std_k_auto   Compatibilità
+
+
+------ SIMULAZIONE DEL 04/12/2026 ALLE ORE 16:41 ------
+=== PARAMETRI CONVERGENTI / MIGLIORI ===
+Pres [Atm]   moltiplicatore  PERC_water   Arricch. INT Arricch. EXTT_WATER [K]  T_FUEL [K]   K_max        std_k_max    K_auto       std_k_auto   Compatibilità
+
+
+------ SIMULAZIONE DEL 04/12/2026 ALLE ORE 16:43 ------
+=== PARAMETRI CONVERGENTI / MIGLIORI ===
+Pres [Atm]   moltiplicatore  PERC_water   Arricch. INT Arricch. EXTT_WATER [K]  T_FUEL [K]   K_max        std_k_max    K_auto       std_k_auto   Compatibilità

@@ -99,3 +99,101 @@ MoltiplicatoreT_WATER [K]  T_FUEL [K]   K_EFF        STD_DEV
 2.25         350          500          1.03087      0.00014      
 2.25         350          550          1.03074      0.00014      
 2.25         350          600          1.03085      0.00015      
+2.25         345          345          1.03203      0.00017      
+2.25         335          335          1.03504      0.00014      
+2.25         325          325          1.03738      0.00016      
+2.25         315          315          1.03999      0.00015      
+2.25         305          305          1.04200      0.00016      
+
+
+------ SIMULAZIONE DEL 15/11/2026 ALLE ORE 14:41 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Arricchimento: 5.61 %
+Pressione di funzionamento: 101325 Pa
+percentuale di acqua leggera nella miscela: 15.00 % 
+RAGGGIO CORE: 100.0 cm
+REFLECTOR SIDE: 10.0 cm
+REFLECTOR BOTTOM: 15.0 cm
+H_CORE: 80.0 cm
+R_PIPE (Soglia): 5.0 cm
+Geometria PIN (R_FUEL, CLAD, R_WATER): 0.5, 0.05, 1.5 cm
+PITCH: 8.87676 cm
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 100 batches, 500000 particles, 10 inactive batches
+================================
+
+MoltiplicatoreT_WATER [K]  T_FUEL [K]   K_EFF        STD_DEV      
+2.5          350          350          0.98286      0.00016      
+2.5          350          400          0.98319      0.00016      
+2.5          350          450          0.98342      0.00016      
+2.5          350          500          0.98347      0.00015      
+2.5          350          550          0.98377      0.00014      
+2.5          350          600          0.98401      0.00015      
+2.5          345          345          0.98394      0.00015      
+2.5          335          335          0.98670      0.00017      
+2.5          325          325          0.98887      0.00017      
+2.5          315          315          0.99129      0.00015      
+2.5          305          305          0.99293      0.00013      
+
+
+------ SIMULAZIONE DEL 15/11/2026 ALLE ORE 18:48 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Arricchimento: 5.61 %
+Pressione di funzionamento: 101325 Pa
+percentuale di acqua leggera nella miscela: 15.00 % 
+RAGGGIO CORE: 110.0 cm
+REFLECTOR SIDE: 10.0 cm
+REFLECTOR BOTTOM: 15.0 cm
+H_CORE: 80.0 cm
+R_PIPE (Soglia): 5.0 cm
+Geometria PIN (R_FUEL, CLAD, R_WATER): 0.5, 0.05, 1.5 cm
+PITCH: 9.76444 cm
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 100 batches, 500000 particles, 10 inactive batches
+================================
+
+MoltiplicatoreT_WATER [K]  T_FUEL [K]   K_EFF        STD_DEV      
+2.75         350          350          0.93112      0.00014      
+2.75         350          400          0.93147      0.00016      
+2.75         350          450          0.93189      0.00017      
+2.75         350          500          0.93197      0.00012      
+2.75         350          550          0.93230      0.00014      
+2.75         350          600          0.93273      0.00015      
+2.75         345          345          0.93245      0.00015      
+2.75         335          335          0.93475      0.00015      
+2.75         325          325          0.93667      0.00014      
+2.75         315          315          0.93845      0.00016      
+2.75         305          305          0.94010      0.00015      
+
+
+------ SIMULAZIONE DEL 15/11/2026 ALLE ORE 23:14 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Arricchimento: 5.61 %
+Pressione di funzionamento: 101325 Pa
+percentuale di acqua leggera nella miscela: 15.00 % 
+RAGGGIO CORE: 120.0 cm
+REFLECTOR SIDE: 10.0 cm
+REFLECTOR BOTTOM: 15.0 cm
+H_CORE: 80.0 cm
+R_PIPE (Soglia): 5.0 cm
+Geometria PIN (R_FUEL, CLAD, R_WATER): 0.5, 0.05, 1.5 cm
+PITCH: 10.65211 cm
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 100 batches, 500000 particles, 10 inactive batches
+================================
+
+MoltiplicatoreT_WATER [K]  T_FUEL [K]   K_EFF        STD_DEV      
+3.0          350          350          0.87818      0.00014      
+3.0          350          400          0.87843      0.00013      
+3.0          350          450          0.87871      0.00013      
+3.0          350          500          0.87911      0.00014      
+3.0          350          550          0.87911      0.00013      
+3.0          350          600          0.87947      0.00014      
+3.0          345          345          0.87905      0.00015      
+3.0          335          335          0.88131      0.00017      
+3.0          325          325          0.88274      0.00014      
+3.0          315          315          0.88459      0.00015      
+3.0          305          305          0.88606      0.00014      

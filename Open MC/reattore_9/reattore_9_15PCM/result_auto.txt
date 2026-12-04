@@ -1,0 +1,42 @@
+
+
+------ SIMULAZIONE DEL 03/12/2026 ALLE ORE 15:15 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 120 batches, 1000000 particles, 20 inactive batches
+================================
+
+Pres [Pa]    PITCH [cm]   PERC_water   Arricch_INT     Arricch_EXT     T_WATER [K]  T_FUEL [K]   K_AUTO       STD_DEV     K_MAX        STD_DEV     Compatibilità
+
+
+------ SIMULAZIONE DEL 03/12/2026 ALLE ORE 15:19 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 120 batches, 1000000 particles, 20 inactive batches
+================================
+
+Pres [Pa]    PITCH [cm]   PERC_water   Arricch_INT     Arricch_EXT     T_WATER [K]  T_FUEL [K]   K_AUTO       STD_DEV     K_MAX        STD_DEV     Compatibilità
+101325.0    14.203      0.15        10.00          5              350          600          0.76080      0.00009     0.98942     0.00041     545.28200   
+
+
+------ SIMULAZIONE DEL 04/12/2026 ALLE ORE 16:41 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 120 batches, 10000 particles, 20 inactive batches
+================================
+
+Pres [Pa]    PITCH [cm]   PERC_water   Arricch_INT     Arricch_EXT     T_WATER [K]  T_FUEL [K]   K_AUTO       STD_DEV     K_MAX        STD_DEV     Compatibilità
+101325.0    14.203      0.15        10.00          5              350          600          0.75967      0.00089     0.98942     0.00041     233.49610   
+
+
+------ SIMULAZIONE DEL 04/12/2026 ALLE ORE 16:43 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 120 batches, 1000000 particles, 20 inactive batches
+================================
+
+Pres [Pa]    PITCH [cm]   PERC_water   Arricch_INT     Arricch_EXT     T_WATER [K]  T_FUEL [K]   K_AUTO       STD_DEV     K_MAX        STD_DEV     Compatibilità
