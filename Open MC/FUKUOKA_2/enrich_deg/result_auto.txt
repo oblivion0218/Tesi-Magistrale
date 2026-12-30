@@ -1,0 +1,15 @@
+
+------ SIMULAZIONE DEL 29/12/2026 ALLE ORE 13:33 ------
+=== PARAMETRI DI SIMULAZIONE ===
+intensità sorgente: 2.02e+17 fotoni/s
+Target (R, H, Pos): 2.0, 10.0, 40.0 cm
+Settings: 120 batches, 1000000 particles, 10 inactive batches
+================================
+
+Pres [Pa]    PITCH        PERC_water   Arricch_INT     Arricch_EXT     T_WATER [K]  T_FUEL [K]   K_AUTO       STD_DEV     K_MAX        STD_DEV     Compatibilità
+101325.0    0.70        0.15        0.000          1.000          350          600          0.46040      0.00006     0.97813     0.00013     3644.39284  
+101325.0    0.70        0.15        100.000        1.000          350          600          1.25139      0.00009     0.97813     0.00013     1705.35221  
+101325.0    0.70        0.15        24.220         1.000          350          600          1.09330      0.00010     0.97813     0.00013     704.30124   
+101325.0    0.70        0.15        8.580          1.000          350          600          0.97811      0.00010     0.97813     0.00013     0.10830     
+
+

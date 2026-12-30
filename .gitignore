@@ -1,3 +1,31 @@
 Open MC/reattore_0/statepoint.10.h5
 Open MC/reattore_0/statepoint.100.h5
 Open MC/veleno_1/target/surface_source.h5
+OpenMC/veleno_*
+
+# Immagini e grafici
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.pdf
+
+# Artefatti e XML generati da OpenMC
+*.xml
+*.h5
+summary.h5
+tallies.out
+statepoint*.h5
+*statepoint*.h5
+
+# File temporanei Python / Jupyter / Papermill
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+papermill_out*.ipynb
+*.log
+*.tmp
+*.bak
+*~

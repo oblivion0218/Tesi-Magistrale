@@ -1,0 +1,4 @@
+------ SIMULAZIONE DEL 29/12/2026 ALLE ORE 13:33 ------
+=== SINGOLO K_MAX (idx=4, k_max=0.97813 +/- 0.00013) ===
+Pres [Atm]   moltiplicatore  PERC_water   Arricch. INT Arricch. EXT T_WATER [K]  T_FUEL [K]   K_max        std_k_max    K_auto       std_k_auto   Compatibilità
+1            0.700           0.15         8.58         1            350          600          0.97813      0.00013      0.97811      0.00010      0.10830     
